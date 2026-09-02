@@ -1,0 +1,11 @@
+# Device Configuration List
+# Format: DeviceName, LocalIP, Cloud1IP, Cloud2IP, Username, Password
+BLCA 2, node2.local, node2.<TAILNET>.ts.net, 100.x.x.x, <DEVICE_USER>, ********
+BLCA 3, node3.local, node3.<TAILNET>.ts.net, 100.x.x.x, <DEVICE_USER>, ********
+BLCA 4, node4.local, node4.<TAILNET>.ts.net, 100.x.x.x, <DEVICE_USER>, ********
+BLCA 5, node5.local, node5.<TAILNET>.ts.net, 100.x.x.x, <DEVICE_USER>, ********
+BLCA 6, node6.local, node6.<TAILNET>.ts.net, 100.x.x.x, <DEVICE_USER>, ********
+BLCA 7, node7.local, node7.<TAILNET>.ts.net, 100.x.x.x, <DEVICE_USER>, ********
+BLCA 8, node8.local, node8.<TAILNET>.ts.net, 100.x.x.x, <DEVICE_USER>, ********
+BLCA 10, node10.local, node10.<TAILNET>.ts.net, 100.x.x.x, <DEVICE_USER>, ********
+BLCA 11, node11.local, node11.<TAILNET>.ts.net, 100.x.x.x, <DEVICE_USER>, ********
